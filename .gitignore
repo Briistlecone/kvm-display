@@ -1,0 +1,6 @@
+# local notes and helpers that assume this home network
+NOTES.local.md
+wread.sh
+ddc-read.ps1
+# upstream release archives (download from the display-switch releases page)
+*.zip
